@@ -8,4 +8,12 @@ cask "m-ipe" do
   end
 
   app "Ipe.app"
+
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-d", "com.apple.quarantine", "{{staged_path}}/Ipe.app"],
+        sudo:         false,
+        must_succeed: false,
+        print_stderr: false
+  end
 end
