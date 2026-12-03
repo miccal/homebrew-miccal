@@ -1,5 +1,5 @@
 cask "m-setshot" do
-  version "1.0.1"
+  version "1.1"
 
   url "https://github.com/adamengst/setshot-app/releases/download/v#{version}/SetShot-#{version}.zip"
 
