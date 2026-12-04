@@ -5,7 +5,10 @@ cask "m-mpv" do
 
   livecheck do
     url "https://nightly.link/mpv-player/mpv/workflows/build/master"
-    regex(/mpv[._-]v(.+)[._-]macos[._-]27[._-]arm\.zip"/i)
+    regex(/mpv[._-]v(.+)[._-]macos[._-](\d{2})[._-]arm\.zip"/i)
+    strategy :page_match do |page, regex|
+      page.scan(regex).map do |match|
+        match.values_at(0, 1).compact.join(",")
   end
 
   container nested: "mpv.tar.gz"
