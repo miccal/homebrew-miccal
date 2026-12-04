@@ -9,6 +9,8 @@ cask "m-mpv" do
     strategy :page_match do |page, regex|
       page.scan(regex).map do |match|
         match.values_at(0, 1).compact.join(",")
+      end
+    end
   end
 
   container nested: "mpv.tar.gz"
