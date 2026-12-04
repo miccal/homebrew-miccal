@@ -8,7 +8,15 @@ cask "m-microsoft-defender" do
     strategy :header_match
   end
 
-  pkg "Microsoft_Defender_#{version}_Individuals_Installer.pkg"
+  pkg "Microsoft_Defender_#{version}_Individuals_Installer.pkg",
+      # installer -showChoicesXML -pkg filename.pkg -target /
+      choices: [
+        {
+          "choiceIdentifier" => "com.microsoft.package.Microsoft_AutoUpdate.app",
+          "choiceAttribute"  => "selected",
+          "attributeSetting" => 0,
+        },
+      ]
 
   uninstall script:  {
               executable: "/Library/Application Support/Microsoft/Defender/uninstall/uninstall",
