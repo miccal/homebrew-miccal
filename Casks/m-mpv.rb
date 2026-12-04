@@ -8,11 +8,9 @@ cask "m-mpv" do
     regex(/mpv[._-]v(.+)[._-]macos[._-]26[._-]arm\.zip"/i)
   end
 
-#  container type: :zip, nested: "mpv-v#{version}-macos-27-arm/mpv.tar.gz"
+  container nested: "mpv.tar.gz"
 
-#  app "mpv.app"
-
-  installer manual: "mpv-v#{version}-macos-27-arm/mpv.tar.gz/mpv.app"
+  app "mpv.app"
 
   postflight_steps do
     run "/usr/bin/xattr",
