@@ -1,5 +1,5 @@
 cask "m-obs" do
-  version "33.0.3"
+  version "33.1.0-beta1"
 
   url "https://github.com/obsproject/obs-studio/releases/download/#{version}/OBS-Studio-#{version}-macOS-Apple.dmg"
 
