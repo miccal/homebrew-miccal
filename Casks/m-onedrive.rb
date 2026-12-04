@@ -1,5 +1,5 @@
 cask "m-onedrive" do
-  version "26.213.1101.0009"
+  version "26.218.1108.0006"
 
   url "https://oneclient.sfx.ms/Mac/Installers/#{version}/universal/OneDrive.pkg"
 
