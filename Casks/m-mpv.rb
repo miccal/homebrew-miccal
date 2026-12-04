@@ -8,7 +8,7 @@ cask "m-mpv" do
     regex(/mpv[._-]v(.+)[._-]macos[._-]26[._-]arm\.zip"/i)
   end
 
-  container nested: "mpv-v#{version}-macos-27-arm.zip/mpv-v#{version}-macos-27-arm/mpv.tar.gz"
+  container nested: "mpv-v#{version}-macos-27-arm/mpv.tar.gz"
 
   app "mpv.app"
 
