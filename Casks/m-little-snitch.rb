@@ -1,5 +1,5 @@
 cask "m-little-snitch" do
-  version "6.5.1,7310"
+  version "7.0"
 
   version_suffix1 = "/nightly" if version.csv.second
   version_suffix2 = "-nightly-(#{version.csv.second})" if version.csv.second
