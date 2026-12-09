@@ -5,13 +5,7 @@ cask "m-obs" do
 
   livecheck do
     url :url
-    strategy :github_releases do |json|
-      json.map do |release|
-        next if release["draft"]
-
-        release["tag_name"]
-      end
-    end
+    strategy :github_releases
   end
 
   app "OBS.app"
