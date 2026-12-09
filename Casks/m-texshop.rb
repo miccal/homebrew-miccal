@@ -3,8 +3,6 @@ cask "m-texshop" do
 
   url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version}/TeXShop-#{version}.zip"
 
-  app "TeXShop.app"
-
   livecheck do
     url :url
     regex(/^v?.?(.+)$/i)
@@ -19,6 +17,8 @@ cask "m-texshop" do
       end
     end
   end
+
+  app "TeXShop.app"
 
   postflight_steps do
     run "/usr/bin/xattr",
