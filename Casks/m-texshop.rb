@@ -5,7 +5,7 @@ cask "m-texshop" do
 
   livecheck do
     url :url
-    regex(/v?.?(\d+.+)\/TeXShop[._-](\d+.+[^source])\.zip/i)
+    regex(/v[._-](\d+.+)\/TeXShop[._-](\d+.+[^source])\.zip/i)
     strategy :github_releases do |json, regex|
       json.map do |release|
         next if release["draft"]
