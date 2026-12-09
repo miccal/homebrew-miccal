@@ -5,7 +5,7 @@ cask "m-texshop" do
 
   livecheck do
     url :url
-    regex(%r{v?[._-]?(\d+.+)/TeXShop[._-](\d+.+[^source])\.zip}i)
+    regex(%r{v?[._-]?(\d+.+)/TeXShop[._-]v?[._-]?(\d+.+[^source])\.zip}i)
     strategy :github_releases do |json, regex|
       json.map do |release|
         next if release["draft"]
@@ -14,7 +14,7 @@ cask "m-texshop" do
           match = asset["browser_download_url"]&.match(regex)
           next unless match
 
-          "#{match[1]},#{match[2]}"
+          match.values_at(1, 2).uniq.join(",")
         end
       end.flatten
     end
