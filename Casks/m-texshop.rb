@@ -5,6 +5,21 @@ cask "m-texshop" do
 
   app "TeXShop.app"
 
+  livecheck do
+    url :url
+    regex(/TeXShop[._-]v?(.+)\.zip/i)
+    strategy :github_releases do |json, regex|
+      json.map do |release|
+        next if release["draft"]
+
+        match = release["tag_name"]&.match(regex)
+        next if match.blank?
+
+        match[1]
+      end
+    end
+  end
+
   postflight_steps do
     run "/usr/bin/xattr",
         args:         ["-d", "com.apple.quarantine", "{{staged_path}}/TeXShop.app"],
