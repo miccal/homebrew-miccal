@@ -1,11 +1,11 @@
 cask "m-texshop" do
-  version "5.57"
+  version "6.00"
 
-  url "https://pages.uoregon.edu/koch/texshop/texshop-64/texshop#{version.no_dots}.zip"
+  url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version}/TeXShop-#{version}.zip"
 
-  livecheck do
-    cask "texshop"
-  end
+#  livecheck do
+#    cask "texshop"
+#  end
 
   app "TeXShop.app"
 end
