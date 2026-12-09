@@ -14,7 +14,7 @@ cask "m-texshop" do
           match = asset["browser_download_url"]&.match(regex)
           next unless match
 
-          match.values_at(1, 2).uniq.join(",")
+          match.values_at(1, 2).join(",")
         end
       end.flatten
     end
