@@ -10,7 +10,7 @@ cask "m-mpv" do
     regex(/mpv[._-]v(.+)[._-]macos[._-](\d{2})[._-]arm\.zip"/i)
     strategy :page_match do |page, regex|
       page.scan(regex).map do |match|
-        match.values_at(0, 1).compact.join(",")
+        match.values_at(0, 1).join(",")
       end
     end
   end
