@@ -5,7 +5,13 @@ cask "m-keepingyouawake" do
 
   livecheck do
     url :url
-    strategy :github_releases
+    strategy :github_releases do |json|
+      json.map do |release|
+        next if release["draft"]
+
+        release["tag_name"]
+      end
+    end
   end
 
   app "KeepingYouAwake.app"
