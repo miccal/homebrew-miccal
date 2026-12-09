@@ -13,7 +13,7 @@ cask "m-texshop" do
         match = release["tag_name"]&.match(regex)
         next if match.blank?
 
-        match.values_at(0, 1).compact_blank.join(",")
+        match[1]
       end
     end
   end
