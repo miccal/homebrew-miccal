@@ -16,7 +16,7 @@ cask "m-texshop" do
 
           match.values_at(1, 2).join(",")
         end
-      end
+      end.flatten
     end
   end
 
