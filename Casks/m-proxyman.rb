@@ -1,5 +1,5 @@
 cask "m-proxyman" do
-  version "26.6.1,260601"
+  version "26.7.0,260700"
 
   url "https://download.proxyman.com/#{version.csv.second}/Proxyman_#{version.csv.first}.dmg"
 
