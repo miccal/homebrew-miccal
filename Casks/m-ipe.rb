@@ -1,5 +1,5 @@
 cask "m-ipe" do
-  version "7.3.1"
+  version "7.3.2"
 
   url "https://github.com/otfried/ipe/releases/download/#{version}/ipe-#{version}-mac-arm.dmg"
 
