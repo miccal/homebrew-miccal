@@ -13,7 +13,7 @@ cask "m-little-snitch" do
         match = item.next_element&.text&.match(regex)
         next if match.blank?
 
-        match.values_at(1, 2).compact_blank.join(",")
+        match.values_at(1, 2).uniq.join(",")
       end
     end
   end
