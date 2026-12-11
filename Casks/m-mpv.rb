@@ -7,7 +7,7 @@ cask "m-mpv" do
   livecheck do
     #url "https://nightly.link/mpv-player/mpv/workflows/build/master"
     url "https://github.com/mpv-player/mpv/releases/tag/git-release"
-    regex(/mpv[._-]v?(.+)[._-]macos[._-](\d{2})[._-]arm\.zip"/i)
+    regex(/mpv[._-]v(.+)[._-]macos[._-](\d{2})[._-]arm\.zip"/i)
     strategy :page_match do |page, regex|
       page.scan(regex).map do |match|
         match.values_at(0, 1).join(",")
