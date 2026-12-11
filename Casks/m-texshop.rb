@@ -1,5 +1,5 @@
 cask "m-texshop" do
-  version "6.01-beta.1,6.01-beta-1"
+  version "6.01-beta.2,6.01-beta-2"
 
   url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version.csv.first}/TeXShop-#{version.csv.second}.zip"
 
