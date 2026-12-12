@@ -1,5 +1,5 @@
 cask "m-copilot" do
-  version "158.0.4370.63,8870ff3a-80f8-45b2-b6b6-300eef6556e1"
+  version "159.0.4402.55,a2ed5996-22a2-4652-9598-5fa86c4dd25c"
 
   url "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/#{version.csv.second}/Copilot-#{version.csv.first}.pkg"
 
