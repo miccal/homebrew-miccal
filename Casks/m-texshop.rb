@@ -1,22 +1,20 @@
 cask "m-texshop" do
   version "6.01-beta.2,6.01-beta-2"
 
-  url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version.csv.first}/TeXShop-#{version.csv.second}.zip"
+  url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version}/TeXShop-#{version}.zip"
 
   livecheck do
     url :url
-    regex(%r{v?[._-]?(\d+.+)/TeXShop[._-]v?[._-]?(\d+.+[^source])\.zip}i)
+    regex(/^v?\.?(\d+.+)$/i)
     strategy :github_releases do |json, regex|
       json.map do |release|
         next if release["draft"]
 
-        release["assets"]&.map do |asset|
-          match = asset["browser_download_url"]&.match(regex)
-          next unless match
+        match = release["tag_name"]&.match(regex)
+        next if match.blank?
 
-          match.values_at(1, 2).join(",")
-        end
-      end.flatten
+        match[1]
+      end
     end
   end
 
