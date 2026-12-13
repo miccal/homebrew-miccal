@@ -1,5 +1,5 @@
 cask "m-removemacai" do
-  version "1.3.4"
+  version "1.3.6"
 
   url "https://github.com/omlahore/RemoveMacAI/releases/download/v#{version}/RemoveMacAI.zip"
 
