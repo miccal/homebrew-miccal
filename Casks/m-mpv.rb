@@ -1,5 +1,5 @@
 cask "m-mpv" do
-  version "0.42.0-dev-g9880c3f7a-49621952896,27"
+  version "0.42.0-dev-gaf46702b0-49878820951,27"
 
   #url "https://nightly.link/mpv-player/mpv/workflows/build/master/mpv-v#{version.csv.first}-macos-#{version.csv.second}-arm.zip"
   url "https://github.com/mpv-player/mpv/releases/download/git-release/mpv-v#{version.csv.first}-macos-#{version.csv.second}-arm.zip"
