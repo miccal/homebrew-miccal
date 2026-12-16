@@ -1,5 +1,5 @@
 cask "m-tor-browser" do
-  version "17.0a1"
+  version "17.0a2"
 
   url "https://dist.torproject.org/torbrowser/#{version}/tor-browser-macos-#{version}.dmg"
 
