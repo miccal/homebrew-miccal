@@ -1,5 +1,5 @@
 cask "m-dropbox" do
-  version "284.3.5233"
+  version "284.3.5251"
 
   url "https://www.dropbox.com/download?build=#{version}&plat=mac&rtoken=&type=full&arch=arm64"
 
