@@ -1,5 +1,5 @@
 cask "m-zoomus" do
-  version "7.2.5.90525"
+  version "7.3.0.93366"
 
   url "https://cdn.zoom.us/prod/#{version}/arm64/zoomusInstallerFull.pkg"
 
