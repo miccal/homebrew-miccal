@@ -15,4 +15,12 @@ cask "m-keepingyouawake" do
   end
 
   app "KeepingYouAwake.app"
+
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-d", "com.apple.quarantine", "{{staged_path}}/KeepingYouAwake.app"],
+        sudo:         false,
+        must_succeed: false,
+        print_stderr: false
+  end
 end
