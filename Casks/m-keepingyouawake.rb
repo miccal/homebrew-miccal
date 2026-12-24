@@ -1,5 +1,5 @@
 cask "m-keepingyouawake" do
-  version "1.6.8"
+  version "1.6.9beta1"
 
   url "https://github.com/newmarcel/KeepingYouAwake/releases/download/#{version}/KeepingYouAwake-#{version}.zip"
 
