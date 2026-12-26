@@ -1,5 +1,5 @@
 cask "m-tuna" do
-  version "0.120,2631"
+  version "0.121,2645"
 
   url "https://tunaformac.com/download/releases/#{version.csv.second}"
 
