@@ -1,5 +1,5 @@
 cask "m-mole" do
-  version "1.26.0"
+  version "1.26.2"
 
   url "https://mole.fit/Mole.dmg"
 
