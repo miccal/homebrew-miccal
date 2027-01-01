@@ -1,5 +1,5 @@
 cask "m-pake" do
-  version "1.18.1"
+  version "1.19.0"
 
   url "https://pake.run/updates/mac/Pake-#{version}.dmg"
 
