@@ -1,5 +1,5 @@
 cask "m-annotate" do
-  version "1.10.0"
+  version "1.11.0"
 
   url "https://github.com/epilande/Annotate/releases/download/v#{version}/Annotate-#{version}.dmg"
 
